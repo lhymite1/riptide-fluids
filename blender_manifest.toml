@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+
+id = "riptide_fluids"
+version = "1.0.1"
+name = "Riptide Fluids"
+tagline = "FLIP liquid toolkit for Blender 5"
+maintainer = "Riptide Fluids"
+type = "add-on"
+website = "https://github.com"
+tags = ["Physics", "Simulation", "Object"]
+blender_version_min = "5.0.0"
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Riptide Fluids"]
+
+files = "Write fluid cache folders next to the blend file"
